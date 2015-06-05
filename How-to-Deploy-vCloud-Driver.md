@@ -4,7 +4,9 @@ How to Deploy vCloud Driver
 Step1: Prepare vCloud vDC
 ---
 vcenter和vcloud详细安装过程见文档：[Hybrid Cloud Environment Setup Guide.doc](https://github.com/Hybrid-Cloud/badam/blob/master/docs/03.version_docs/01.guids/Hybrid%20Cloud%20Environment%20Setup%20Guide.doc)。
-主要步骤如下：
+
+主要步骤如下:
+
 1. 安装vcenter。ip: `162.3.110.101`， username: `root`， password: `*****`
 2. 配置vcenter网络，dvswitch等。
 3. 安装vlcoud。ip: `162.3.110.90`
