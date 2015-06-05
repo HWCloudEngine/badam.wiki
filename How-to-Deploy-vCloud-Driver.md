@@ -24,7 +24,8 @@ Step2： 在被级联层安装依赖
 2. 根据 [readme](https://github.com/Hybrid-Cloud/badam/blob/master/hybrid_cloud_deps/vcloud/readme) 安装依赖包。
 
 
-Step3: 安装vlcoud driver到被级联层
+Step3: 安装vlcoud driver到被级联层(如果打了fs_patches_of_hybrid_cloud\cherry_for_B038\nova_cascaded补丁，就已经安装driver，就不用执行以下步骤了。)
+补丁获取路径：https://github.com/Hybrid-Cloud/badam/tree/master/fs_patches_of_hybrid_cloud/cherry_for_B038
 ---
 1. 从 [github](todo) 下载代码
 2. **安装nova driver:**  拷贝nova driver文件夹`/nova/virt/vcloudapi`到目录`/usr/lib64/python2.6/site-packages/nova/virt`下
