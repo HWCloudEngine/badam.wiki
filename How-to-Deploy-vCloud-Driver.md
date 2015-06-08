@@ -16,7 +16,13 @@ vcenter和vcloud详细安装过程见文档：[Hybrid Cloud Environment Setup Gu
 7. 在上述组织中创建一个vDC `vdc_01`
 8. 创建vcloud网络
 
-
+如何通过创建的用户登录并管理组织：
+步骤
+1
+在浏览器中，键入组织的 URL，并按 Enter。
+例如，键入 https://cloud.example.com/cloud/org/myOrg。
+2
+键入用户名和密码，并单击登录。
 
 Step2： 在被级联层安装依赖
 ---
