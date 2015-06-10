@@ -262,7 +262,7 @@ Step 4: Configure Drivers on Cascading Node AZ31 *(todo: wangliuan, cinder confi
     provider_tunnel_network_name = subnet-11111111
     use_for_dr = False
     ```
-    The provider_api_network_id and provider_tunnel_network_id is two prepared cascaded network id, provider_api_network_name and provider_tunnel_network_name is two prepared aws subnet id, and if your driver is used for disaster recovery or not.
+    The provider_api_network_id and provider_tunnel_network_id are two prepared cascaded network id, you should create two network in cascaded network, and replace 'provider_api_network_id' and 'provider_tunnel_network_id' with the new networkid, 'provider_api_network_name' and 'provider_tunnel_network_name' are two prepared aws subnet id(now they are the same as 'subnet_api' and 'subnet_data' in [provider_opts]), 'use_for_dr' is the key what if your driver is used for disaster recovery or not.
     
 2. Configre cinder driver 
 
@@ -272,4 +272,3 @@ Step 5: Some optimizing configration
 
  - Mapping glance image `aaa-bbb-ccc-ddd` to AWS AMI `ami-eeeee`: 
  Add a tag, of which key is `hyrid_cloud_image_id` and value is `aaa-bbb-ccc-ddd`, to AWS AMI `ami-eeeee`
-
