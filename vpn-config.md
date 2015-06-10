@@ -14,8 +14,8 @@
     # Uncomment the next line to enable packet forwarding for IPv4
     net.ipv4.ip_forward=1
     ```
-3. 从[这里](https://github.com/Hybrid-Cloud/badam/tree/master/hybrid_cloud_config/vcloud)下载文件vmwareapi.filters，copy到目录`/etc/nova/rootwrap.d/`:
-    
-    ```shell
-    cp  vmwareapi.filters  /etc/nova/rootwrap.d/
+3. Add ipsec config dir to /etc/ipsec.conf file:
+    ```config
+    # Add connections here
+    include /etc/ipsec.d/ipsec.*.conf
     ```
