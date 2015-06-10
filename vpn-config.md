@@ -20,3 +20,25 @@
   # Add connections here
   include /etc/ipsec.d/ipsec.*.conf
   ```
+   Add conn config to /etc/ipsec.d/ipsec.local.config file:
+  ```config
+  conn aws-tunnel
+        type=tunnel
+        authby=secret
+        # left subnet ip
+        left=192.168.0.1
+        # left subnet cidr
+        leftsubnet=192.168.0.0/16
+        # left nat ip
+        leftid=7.7.7.7
+        leftnexthop=%defaultroute
+        # right subnet ip
+        right=172.31.31.1
+        # right nat ip
+        rightid=6.6.6.6
+        # right subnet cidr
+        rightsubnet=172.31.32.0/20
+        rightnexthop=%defaultroute
+        pfs=yes
+        auto=add
+  ```
