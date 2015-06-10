@@ -20,6 +20,13 @@
   # Add connections here
   include /etc/ipsec.d/ipsec.*.conf
   ```
+  
+   Change the protostack to 'netkey' in /etc/ipsec.conf file:
+   ```config
+   # which IPsec stack to use. auto will try netkey, then klips then mast
+   protostack=netkey
+   ```
+
    Add conn config to /etc/ipsec.d/ipsec.local.config file:
   ```config
   conn aws-tunnel
