@@ -50,12 +50,17 @@
         auto=add
   ```
 
-4. Restart ipsec, run the cmd:
+4. Add PSK pair in /etc/ipsec.secrets file:
+   ```config
+   7.7.7.7 6.6.6.6: PSK "AdsKDDssdfasdfasdfasdfasdf"
+   ```
+
+5. Restart ipsec, run the cmd:
   ```shell 
   service ipsec restart
   ```
 
-5. when you finish the config of the vpn1 and vpn2, you can start the connection, run the below cmds in vpn1 (replace the 'aws-tunnel' to actual you defined in ipsec.local.conf)
+6. when you finish the config of the vpn1 and vpn2, you can start the connection, run the below cmds in vpn1 (replace the 'aws-tunnel' to actual you defined in ipsec.local.conf)
   ```shell 
   ipsec auto --up aws-tunnel
   ```
