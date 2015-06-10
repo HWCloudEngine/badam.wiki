@@ -1,7 +1,7 @@
 1. Install openswan, if your os is ubuntu, you can do the follow cmd:
-    ```shell 
-    sudo apt-get install openswan
-    ```
+```shell 
+sudo apt-get install openswan
+```
 
 2. Make the host ip forword enable, change the value as the follows in /etc/sysctl.conf:
     ```config
