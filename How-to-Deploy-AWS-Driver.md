@@ -272,3 +272,18 @@ Step 5: Some optimizing configration
 
  - Mapping glance image `aaa-bbb-ccc-ddd` to AWS AMI `ami-eeeee`: 
  Add a tag, of which key is `hyrid_cloud_image_id` and value is `aaa-bbb-ccc-ddd`, to AWS AMI `ami-eeeee`
+
+
+Troubleshootings
+=========
+1. 现象：adapter的aws请求不能完成，抛出异常：RequestExpired: Request has expired 
+原因：时间与aws不同步。当前adapter从本地获取系统时间，计算一个超时时间，附加在aws请求中发送。如果aws服务端时间超过超时时间，则会返回该异常
+解决方案：同步的正确。比如ntpdate ntp.ubuntu.com
+
+2. 现象：adapter的aws请求不能完成，抛出异常：无操作权限。
+原因：当前用户（上述配置中key pair决定）无权限
+解决方案：登录aws账户，在IAM服务中为用户打开对应权限（附加对应policy）
+
+3. 现象：启动nova-compute服务后，马上下发虚拟机创建等请求，有一定概率失败。
+原因： 服务启动时需要连接aws查询状态，收网络状况影响，这个时间比较长，导致初始化时间比较长。
+解决方案：nova-compute服务启动之后需要等一段时间（比如20秒），或者看nova-compute进程正常启动后，再下发命令。
