@@ -11,6 +11,7 @@ aws计算（wangfeng）
 1. 第一次上传镜像创建vm会非常慢（小时级别），无法演示。要提前上传镜像到aws，并建立关联
 2. 不建议通过“迁移不带数据卷的vm的数据卷”的方式来创建vm，没有完整测试过。发放vm走正常流程
 
+
 vcenter计算（liuling）
 ---
 1. 用windows的镜像发放虚拟机，windows镜像必须安装virtIO. 已经验证镜像windows2012
