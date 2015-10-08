@@ -1,6 +1,6 @@
 ## Get token by location
 
-POST /v3/auth/tokens
+**POST /v3/auth/tokens**
 
 ### Request Body:
 > {
