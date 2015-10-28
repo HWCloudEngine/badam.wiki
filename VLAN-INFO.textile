@@ -25,3 +25,40 @@ NTP Server IP     162.3.110.1
 Default Gateway   162.3.110.1
 
 
+***
+
+* cascading Node 
+external_api      vlan 1000   162.3.128.0/24 
+tunnel_bearing    vlan 1215   172.28.48.0/20  172.28.48.2-240
+internal_api      vlan 1216(install vlan)
+external_om       vlan 1217
+Reverse proxy IP  162.3.128.70
+Froward proxy IP  162.3.128.71
+NTP main IP       162.3.128.72
+NTP sub IP        162.3.128.73
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
+
+* Auth Gateway Node 
+external_api      vlan 1000   162.3.128.0/24 
+tunnel_bearing    vlan 1218   172.28.48.0/20  172.28.48.2-240
+internal_api      vlan 1219(install vlan)
+external_om       vlan 1220
+Reverse proxy IP  162.3.128.80
+Froward proxy IP  162.3.128.81
+NTP main IP       162.3.128.82
+NTP sub IP        162.3.128.83
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
+
+* sub-cloud Node 
+external_api      vlan 1000   162.3.128.0/24 
+tunnel_bearing    vlan 1221   172.28.48.0/20  172.28.48.2-240
+internal_api      vlan 1222(install vlan)
+external_om       vlan 1223
+Reverse proxy IP  162.3.128.90
+Froward proxy IP  162.3.128.91
+NTP main IP       162.3.128.92
+NTP sub IP        162.3.128.93
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
