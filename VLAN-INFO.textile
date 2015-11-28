@@ -62,3 +62,16 @@ NTP main IP       162.3.128.92
 NTP sub IP        162.3.128.93
 NTP Server IP     162.3.110.1
 Default Gateway   162.3.110.1
+
+***
+dev-nash
+external_api      vlan 1000   162.3.128.0/24 
+tunnel_bearing    vlan 1224   172.28.48.0/20  172.28.48.2-240
+internal_api      vlan 1225(install vlan)
+external_om       vlan 1226
+Reverse proxy IP  162.3.128.100
+Froward proxy IP  162.3.128.101
+NTP main IP       162.3.128.102
+NTP sub IP        162.3.128.103
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
