@@ -75,3 +75,16 @@ NTP main IP       162.3.128.102
 NTP sub IP        162.3.128.103
 NTP Server IP     162.3.110.1
 Default Gateway   162.3.110.1
+
+***
+v1r5c10SPC700 133.50 cascading node
+external_api      vlan 1000   162.3.133.0/24 
+tunnel_bearing    vlan 1235   172.28.48.0/20  172.28.48.2-240
+internal_api      vlan 1236(install vlan)
+external_om       vlan 1237
+Reverse proxy IP  162.3.133.50
+Froward proxy IP  162.3.133.51
+NTP main IP       162.3.133.52
+NTP sub IP        162.3.133.53
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
