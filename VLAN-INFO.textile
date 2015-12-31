@@ -88,3 +88,15 @@ NTP main IP       162.3.133.52
 NTP sub IP        162.3.133.53
 NTP Server IP     162.3.110.1
 Default Gateway   162.3.110.1
+
+v1r5c10SPC111 133.60 hws node
+external_api      vlan 1000   162.3.133.0/24 
+tunnel_bearing    vlan 1238   172.28.48.0/20  172.28.48.2-240
+internal_api      vlan 1239(install vlan)
+external_om       vlan 1240
+Reverse proxy IP  162.3.133.60
+Froward proxy IP  162.3.133.61
+NTP main IP       162.3.133.62
+NTP sub IP        162.3.133.63
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
