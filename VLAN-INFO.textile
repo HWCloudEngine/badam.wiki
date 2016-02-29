@@ -119,7 +119,7 @@ Default Gateway   162.3.110.1
 
 ***
 Cascading Node
-v1r5c10SPC100 135.50 HWS-Cascading Node
+v1r5c10SPC100 162.3.150.50 HWS-Cascading Node
 external_api      vlan 998   172.16.11.0/24 
 tunnel_bearing    vlan 1256   172.28.48.0/20  172.28.48.2-240
 internal_api      vlan 1257(install vlan)
