@@ -120,13 +120,13 @@ Default Gateway   162.3.110.1
 ***
 Cascading Node
 v1r5c10SPC100 162.3.150.50 HWS-Cascading Node
-external_api      vlan 998   172.16.11.0/24 
-tunnel_bearing    vlan 1256   172.28.48.0/20  172.28.48.2-240
+external_api      vlan 1000    162.3.150.0/24 
+tunnel_bearing    vlan 1256   192.28.48.0/20  192.28.48.2-240
 internal_api      vlan 1257(install vlan)
 external_om       vlan 1258
-Reverse proxy IP  172.16.11.70
-Froward proxy IP  172.16.11.71
-NTP main IP       172.16.11.72
-NTP sub IP        172.16.11.73
+Reverse proxy IP  162.3.150.50
+Froward proxy IP  162.3.150.51
+NTP main IP       162.3.150.52
+NTP sub IP        162.3.150.53
 NTP Server IP     162.3.110.1
-Default Gateway   172.16.0.1
+Default Gateway   162.3.110.1
