@@ -103,7 +103,7 @@ Default Gateway   162.3.110.1
 
 
 
-v1r5c10SPC111 133.60 my fs node
+v1r5c10SPC111 133.70 hws node
 external_api      vlan 1000   162.3.133.0/24 
 tunnel_bearing    vlan 1250   172.28.48.0/20  172.28.48.2-240
 internal_api      vlan 1251(install vlan)
