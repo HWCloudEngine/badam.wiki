@@ -130,3 +130,18 @@ NTP main IP       162.3.150.52
 NTP sub IP        162.3.150.53
 NTP Server IP     162.3.110.1
 Default Gateway   162.3.110.1
+
+
+***
+Jacket Node
+v1r5c10SPC100 162.3.150.60 HWS jacket Test Node
+external_api      vlan 1000    162.3.150.0/24 
+tunnel_bearing    vlan 1260   192.28.48.0/20  192.28.48.2-240
+internal_api      vlan 1261(install vlan)
+external_om       vlan 1262
+Reverse proxy IP  162.3.150.60
+Froward proxy IP  162.3.150.61
+NTP main IP       162.3.150.62
+NTP sub IP        162.3.150.63
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
