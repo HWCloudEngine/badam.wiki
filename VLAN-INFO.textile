@@ -158,3 +158,16 @@ NTP main IP       162.3.150.72
 NTP sub IP        162.3.150.73
 NTP Server IP     162.3.110.1
 Default Gateway   162.3.110.1
+
+
+v1r5c10SPC100u20 162.3.152.70 DT openstack cascaded Node
+external_api      vlan 1000    162.3.152.0/24 
+tunnel_bearing    vlan 1283   192.28.48.0/20  192.28.48.2-240
+internal_api      vlan 1284(install vlan)
+external_om       vlan 1285
+Reverse proxy IP  162.3.152.70
+Froward proxy IP  162.3.152.71
+NTP main IP       162.3.152.72
+NTP sub IP        162.3.152.73
+NTP Server IP     162.3.110.1
+Default Gateway   162.3.110.1
